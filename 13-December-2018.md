@@ -1,5 +1,3 @@
-# 13 December 2018
-
 While writing the tests for the category class today I noticed a problem with the current data structure I am using. Currently the category class implements the new `Map` data structure from `ES6`.
 
 Having a map as the collection of transactions allows me to retrieve, insert, and remove items quickly; `O(1)` time. However a map has no order, which will be an issue when implementing the 'recent transactions' list.
